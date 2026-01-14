@@ -1,39 +1,52 @@
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  body {
+    background:linear-gradient(135deg,#43cea2,#185a9d);
+    margin: 0;
+    padding: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
+    flex-direction: column;
+    font-family: 'Poppins',sans-serif;
 }
 
-.card {
+h2{
+    align-items: center;
+    color:red;
+    margin-top: 0%;
+    align-content: center;
+    font-size: 30px;
+}
+form{
     background: white;
-    padding: 20px 30px;
-    border-radius: 10px;
-    width: 350px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    width:300px;
+    margin: auto;
+    margin-top: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
 }
-
-input {
-    width: 100%;
-    padding: 8px;
-    margin: 6px 0;
-}
-
-button {
-    width: 100%;
-    padding: 10px;
-    background: #007bff;
-    color: white;
+button{
+    background-color:#185a9d;
     border: none;
-    border-radius: 5px;
+    color: white;
     font-size: 16px;
+    cursor:pointer;
+   padding: 10px 20px;
+   border-radius: 25px;
+   margin-top: 10px;
+}
+button:hover{
+    background: #43cea2;
+    transform: scale(1.05);
+}
+input{
+    padding: 10px;
+    width: 80%;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    margin-top: 10px;
 }
 
-.result {
-    margin-top: 15px;
-    background: #eef;
-    padding: 10px;
-    border-radius: 5px;
-}
